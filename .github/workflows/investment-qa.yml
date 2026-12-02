@@ -8,7 +8,7 @@ permissions:
   contents: read
 jobs:
   investment:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 10
     env:
       # This browser QA job never publishes its incomplete preview media.
