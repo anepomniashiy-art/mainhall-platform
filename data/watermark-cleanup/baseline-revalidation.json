@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "verified_at_utc": "2026-12-02T23:07:18.511970+00:00",
+  "scope": "Independent metadata inventory comparison; accepted output bytes and review are unchanged.",
+  "live_release": "e1ee55e94b443b5c51307ceb50813a365ed4b628",
+  "live_inventory_observed_at": "2026-12-02T23:05:56.111016+00:00",
+  "original_snapshot_release": "media-3d80b40969236b474392777b2b5e3eb1d81a288c",
+  "live_inventory_sha256": "45067b9134496f67ce73616b76a88799b4f3b7b34fd349e61574aec5e56c672a",
+  "cleanup_manifest_sha256": "cd26c6026a6cb25f18cbb919c1f3e8c167cfa01a293457ffacc44e647c5071d7",
+  "accepted_review_summary_sha256": "563463663ce5bfd9dbcfddaebaff801794536cfefc1db3a495ba294fd5a261e4",
+  "live_paths": 27812,
+  "live_unique": 18295,
+  "identical_paths": 27812,
+  "added_paths": 0,
+  "removed_paths": 0,
+  "changed_paths": 0,
+  "cleanup_target_paths_covered": 23772,
+  "cleanup_target_unique_covered": 15478,
+  "cleanup_target_source_hash_mismatches": 0,
+  "untouched_paths": 4040,
+  "untouched_unique": 2817,
+  "new_or_modified_images_requiring_review": 0,
+  "accepted_outputs_changed": false,
+  "image_qa_rerun_required": false,
+  "reason": "All path/SHA-256/size tuples match the image snapshot already reviewed; every cleanup source SHA remains present at every intended path.",
+  "provenance": {
+    "workflow_run_id": 46991300423,
+    "artifact_id": 15665530095
+  }
+}

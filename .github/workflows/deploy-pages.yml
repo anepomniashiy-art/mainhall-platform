@@ -22,7 +22,17 @@ jobs:
         with:
           node-version: 22
           cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install pinned media restoration dependencies
+        run: python -m pip install --quiet -r data/watermark-cleanup/requirements.txt
       - run: npm ci
+      - name: Hydrate every verified catalogue image before the strict build
+        run: |
+          python3 scripts/download-nmarket-images.py \
+            --source-manifest data/catalogue/nmarket-media.json.gz \
+            --manifest /tmp/mainhall-pages-media.json --workers 64
       - run: npm run build:static
       - name: Verify crawlability, metadata and internal links
         run: python3 tests/seo-export.py

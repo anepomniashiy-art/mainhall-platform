@@ -1,0 +1,234 @@
+{
+  "schema": 1,
+  "reviewed_at_utc": "2026-12-02T23:04:50.032009+00:00",
+  "source_release": "media-3d80b40969236b474392777b2b5e3eb1d81a288c",
+  "manifest_sha256": "cd26c6026a6cb25f18cbb919c1f3e8c167cfa01a293457ffacc44e647c5071d7",
+  "manifest_exact_match": true,
+  "total_unique": 15478,
+  "paths": 23772,
+  "verified_unique": 15478,
+  "hashes_errors": 0,
+  "dimensions_errors": 0,
+  "byte_count_errors": 0,
+  "unresolved_review": 0,
+  "groups": {
+    "fullsize": {
+      "method": "measured_nmarket_inverse",
+      "unique": 14350,
+      "paths": 21631
+    },
+    "scaled": {
+      "method": "measured_nmarket_scaled_inverse",
+      "unique": 1122,
+      "paths": 2133
+    },
+    "manual": {
+      "method": "reviewed_manual_patch",
+      "unique": 6,
+      "paths": 8
+    }
+  },
+  "kinds": {
+    "plan": {
+      "unique": 14299,
+      "paths": 22047
+    },
+    "photo": {
+      "unique": 1179,
+      "paths": 1725
+    }
+  },
+  "raw_detector_class_counts": {
+    "no_match": 15446,
+    "review": 32
+  },
+  "explicit_residual_flags": 6,
+  "unique_detector_review_candidates": 36,
+  "manual_waivers_count": 36,
+  "manual_waivers_meaning": "Detector candidates resolved by direct visual review as real drawing geometry or harmless JPEG traces; none accepted as a known readable watermark.",
+  "known_readable_watermark_waivers": 0,
+  "dct_verification": {
+    "recorded_generation_checks_passed_unique": 15478,
+    "manual_patches_independently_rechecked_unique": 6,
+    "guarantee": "JPEG DCT coefficients outside affected MCU blocks remain identical; dimensions, subsampling and quantization are preserved by the exporter."
+  },
+  "registration_review": {
+    "odd_height_originals_checked": 558,
+    "even_height_controls_checked": 173,
+    "scaled_final_registrations_checked": 1125,
+    "scaled_rule": "Bilinear full canvas 350 x 293; canvas uses ties-to-even rounding; centered integer placement; exact chosen registration persisted in the manifest."
+  },
+  "cpu_dispatch_reproduction": {
+    "exact_output_sha_matches": 12,
+    "representative_rows": 12,
+    "environment": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 NPY_DISABLE_CPU_FEATURES=AVX2,FMA3,AVX512F"
+  },
+  "special_repairs": [
+    {
+      "before_sha256": "3b6d0d8571b5aad3e606a8ae0a2d3fb8a890d8d40db00c87ebfe7f14092241fe",
+      "after_sha256": "d6fd89a16d09450d5e05c64ab74f03da12690e64d92c36aa5fe42bd0b098313e",
+      "paths": [
+        "images/nmarket/a8c33237dee5ee7fb778c30f.jpg"
+      ],
+      "dimensions": [
+        315,
+        384
+      ],
+      "replacement_file": "data/watermark-cleanup/manual/nmarket-pale-floorplan.jpg",
+      "repair_bounds": [
+        105,
+        67,
+        315,
+        259
+      ],
+      "actual_jpeg_visual_review": "clear",
+      "independent_dct_verification": {
+        "jpeg_blocks_total": 2880,
+        "jpeg_blocks_changed": 523,
+        "outside_blocks_unchanged": true
+      }
+    },
+    {
+      "before_sha256": "7c8191baf2c94dd13169ee92aca7e89b4826e3896a025254ccb77142e3375ae1",
+      "after_sha256": "112886c8100c6fad0f25282fd8e08156b19be4a171bd8587de5c883c0b7887de",
+      "paths": [
+        "images/nmarket/b4d893c2434323ec91530be1.jpg",
+        "images/nmarket/d9335085b2ae90593dffd3cd.jpg"
+      ],
+      "dimensions": [
+        338,
+        600
+      ],
+      "replacement_file": "data/watermark-cleanup/manual/nmarket-dark-courtyard.jpg",
+      "repair_bounds": [
+        113,
+        166,
+        338,
+        371
+      ],
+      "actual_jpeg_visual_review": "clear",
+      "independent_dct_verification": {
+        "jpeg_blocks_total": 4897,
+        "jpeg_blocks_changed": 618,
+        "outside_blocks_unchanged": true
+      }
+    },
+    {
+      "before_sha256": "aac10e835695a896f76394a1b00ada6a3db37084c63e4a5df4cc50fa4c8f8719",
+      "after_sha256": "268ea64c5dd42baae148fa8ef0c248ebdeeb2d3a07f3d094b3e928dcbb469adf",
+      "paths": [
+        "legacy-mainhall/assets/84cf21ddf58ec618-05_babaevskaya_plan.jpg"
+      ],
+      "dimensions": [
+        952,
+        716
+      ],
+      "replacement_file": "data/watermark-cleanup/manual/babaevskaya-plan.jpg",
+      "repair_bounds": [
+        698,
+        586,
+        867,
+        662
+      ],
+      "actual_jpeg_visual_review": "clear",
+      "independent_dct_verification": {
+        "jpeg_blocks_total": 32130,
+        "jpeg_blocks_changed": 321,
+        "outside_blocks_unchanged": true
+      }
+    },
+    {
+      "before_sha256": "b49469cb19ffd519e6d59154fff579f056ec914405a9c53add26efa1cb559611",
+      "after_sha256": "65a672361ec1a475dd37cfffeaf6ad729f42b623d6ad9944dbfeeb4f612c7843",
+      "paths": [
+        "legacy-mainhall/assets/6ddd87224613cc98-03_volokolamskoe_sho.jpg"
+      ],
+      "dimensions": [
+        536,
+        402
+      ],
+      "replacement_file": "data/watermark-cleanup/manual/volokolamskoe-facade.jpg",
+      "repair_bounds": [
+        0,
+        278,
+        536,
+        300
+      ],
+      "actual_jpeg_visual_review": "clear",
+      "independent_dct_verification": {
+        "jpeg_blocks_total": 5185,
+        "jpeg_blocks_changed": 69,
+        "outside_blocks_unchanged": true
+      }
+    },
+    {
+      "before_sha256": "e31e41a4399724c22c4df8305f68542cbbc956c9945f02e5893dceb7f4ec9c39",
+      "after_sha256": "a5801ae11b3e631343c9147b988b28167ce6ec09c65e4166120f141a05d987f8",
+      "paths": [
+        "images/nmarket/885c2b103e9cd98a7d0e7985.jpg",
+        "images/nmarket/a3b446252e2c5dae6efa31b4.jpg"
+      ],
+      "dimensions": [
+        338,
+        600
+      ],
+      "replacement_file": "data/watermark-cleanup/manual/nmarket-sunset-courtyard.jpg",
+      "repair_bounds": [
+        113,
+        166,
+        338,
+        371
+      ],
+      "actual_jpeg_visual_review": "clear",
+      "independent_dct_verification": {
+        "jpeg_blocks_total": 4897,
+        "jpeg_blocks_changed": 612,
+        "outside_blocks_unchanged": true
+      }
+    },
+    {
+      "before_sha256": "f0733ac88c7117962a4805d993ba5781f99a9da64ec52719b94ea202aaa51449",
+      "after_sha256": "e358e3cc91ffe728d4d340a83aabc4f3662dd21458b6d4a2fb468cdaf3da098b",
+      "paths": [
+        "legacy-mainhall/assets/3205d81ecd6777c8-05_babaevskaya_facad.jpg"
+      ],
+      "dimensions": [
+        964,
+        724
+      ],
+      "replacement_file": "data/watermark-cleanup/manual/babaevskaya-facade.jpg",
+      "repair_bounds": [
+        702,
+        606,
+        884,
+        670
+      ],
+      "actual_jpeg_visual_review": "clear",
+      "independent_dct_verification": {
+        "jpeg_blocks_total": 33033,
+        "jpeg_blocks_changed": 411,
+        "outside_blocks_unchanged": true
+      }
+    }
+  ],
+  "verification_sources": [
+    {
+      "file": "cleaned/fullsize-postcheck.json",
+      "sha256": "76e14ee6cac71afdc84abb2a4289c1c8a9a93e4ec1e323d63e562527a805570e"
+    },
+    {
+      "file": "cleaned/scaled-postcheck.json",
+      "sha256": "50370f16373344cbae3f11f4a2082617649741a2b7394757fd36be106e3c0e8c"
+    },
+    {
+      "file": "cleaned/special-postcheck.json",
+      "sha256": "deb6168a08afcdf1bc59e6a65e9301ae29bc0e64b2121067d89ed48ebdc83ac3"
+    }
+  ],
+  "limitations": [
+    "JPEG compression and watermark compositing prevent a promise of exact recovery of the unavailable original pixels.",
+    "Automatic template scores are review gates, not a proof of visual perfection; all final flagged candidates and six stored repairs received direct visual review.",
+    "Faint compression or texture transitions may remain under magnification, although no readable watermark was found in the reviewed final candidates.",
+    "The unchanged-region guarantee is at JPEG MCU block level, not every pixel immediately outside the exact logo silhouette."
+  ]
+}

@@ -1,4 +1,5 @@
 import {createHash} from 'node:crypto';
+import {execFileSync} from 'node:child_process';
 import {copyFileSync, readFileSync, statSync, rmSync, mkdirSync, writeFileSync, existsSync} from 'node:fs';
 
 // Next exports GET route handlers as extensionless files, even with trailingSlash.
@@ -44,4 +45,14 @@ for (const photo of photoReplacements) {
     if (!/^\/images\/nmarket\/[a-f0-9]{24}\.jpg$/.test(path)) throw Error('Invalid photograph path: ' + path);
     copyFileSync(original, 'out' + path);
   }
+}
+
+// Reproduce the reviewed watermark repairs after all original/source overlays.
+// Publishing builds are strict. CI previews that intentionally omit the 1.7 GB
+// catalogue may opt out of missing files; their receipt explicitly stays incomplete.
+const cleanupManifest = 'data/watermark-cleanup/manifest.json.gz';
+if (existsSync(cleanupManifest)) {
+  const args = ['scripts/restore-watermarked-media.py', '--site-root', 'out', '--apply', '--manifest', cleanupManifest];
+  if (process.env.MAINHALL_ALLOW_INCOMPLETE_MEDIA === '1') args.push('--allow-missing');
+  execFileSync('python3', args, { stdio: 'inherit' });
 }
